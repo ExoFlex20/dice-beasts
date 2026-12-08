@@ -1,0 +1,7 @@
+{
+  "appId": "com.arvin.dicebeasts",
+  "appName": "Dice Beasts",
+  "webDir": "www",
+  "backgroundColor": "#120a1e",
+  "android": { "allowMixedContent": false }
+}
