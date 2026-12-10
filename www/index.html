@@ -531,6 +531,11 @@ body.port .center{height:58vh;order:-1}body.port .top{order:-2}
 .tmenu{display:grid;gap:9px;max-width:380px;margin:10px auto 0}
 .tmenu button{min-height:48px;border:3px solid #000;border-radius:8px;font:700 18px var(--pix);color:#fff;box-shadow:inset 0 -4px 0 rgba(0,0,0,.25),0 4px 0 #000;text-shadow:2px 2px 0 rgba(0,0,0,.35)}
 .tmenu button small{display:block;font:600 13px var(--pix);opacity:.9;text-shadow:none}
+.eula{max-width:620px;margin:6px auto 0;height:calc(100dvh - 215px);min-height:120px;overflow:auto;text-align:left;background:#0d0717;border:3px solid #000;box-shadow:inset 0 0 0 2px #3a2a5e;padding:10px 14px;font:500 14px/1.45 var(--pix);color:#ddd3f5}
+.eula h4{margin:10px 0 3px;font:700 15px var(--pix);color:#ffd166}.eula p{margin:0 0 6px}
+.eck{display:flex;align-items:center;justify-content:center;gap:8px;margin:8px auto 2px;font:600 14px var(--pix);color:#cfc4f0}.eck input{width:20px;height:20px;accent-color:#4cc65a}.eck.off{opacity:.45}
+.tmenu button:disabled{filter:grayscale(.8) brightness(.7)}
+.eh{margin:4px 0 0;font:700 20px var(--pix);color:#fff;text-shadow:2px 2px 0 #000}
 .tmenu button:disabled{opacity:.45}
 .slots{display:grid;gap:8px;text-align:left}.slot{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;background:var(--panel2);border:3px solid #000;padding:8px 10px}
 .slot b{font-size:16px}.slot .odds{margin-top:2px}.slot .bt{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
@@ -541,6 +546,111 @@ textarea.code{width:100%;min-height:90px;background:#0c0716;color:#e6ddff;border
 .cos{min-height:64px;border:3px solid #000;border-radius:8px;background:var(--panel2);color:#fff;font:700 14px var(--pix);padding:6px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:4px}
 .cos .sw2{width:100%;height:18px;border:2px solid #000}
 .cos.on{outline:3px solid #7dff8a}.cos:disabled{opacity:.5;cursor:default}.cos small{font-size:12px;color:var(--mute)}
+</style>
+<style id="compact">
+/* ===== Compact layout for phones in landscape (short screens) ===== */
+@media (max-height:500px){
+ .ov{padding:4px}
+ .sheet{padding:10px 12px;max-height:100dvh;border-width:2px}
+ .sheet h2{font-size:20px}.sheet h3{margin:6px 0 4px;font-size:13px}.sheet .sub{margin:3px 0 6px;font-size:13px}
+ .btn{margin-top:7px;min-height:36px;font-size:15px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.2),0 3px 0 #000}
+ .two{gap:6px}.two .btn{margin-top:2px}
+ .kv{font-size:13px;gap:3px 10px}
+ /* panels */
+ .panel{width:100%;height:calc(100dvh - 8px);grid-template-columns:118px minmax(0,1fr);gap:6px 8px;padding:7px 9px}
+ .phead{gap:7px}.phead h2{font-size:19px}
+ .cchip{font-size:12px;padding:1px 6px}
+ .amts button{min-height:26px;padding:2px 7px;font-size:11px}
+ .xbtn{width:30px;height:30px;font-size:14px;border-width:2px;box-shadow:0 2px 0 #000}
+ .tabs{gap:4px}
+ .tab{min-height:30px;gap:5px;padding:0 6px;font-size:11.5px;line-height:1.05;border-width:2px;box-shadow:0 2px 0 #000}.tab svg{width:15px;height:15px}
+ .plist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;gap:5px;padding-right:2px}
+ .plist>*:not(.urow){grid-column:1/-1}
+ .plist>.ud,.bhead{font-size:11px;line-height:1.25;margin:0!important}
+ .urow{grid-template-columns:30px minmax(0,1fr) auto;grid-template-rows:auto auto;gap:2px 7px;padding:5px 6px;border-width:2px;align-items:center}
+ .urow>.uic{grid-row:1/3;width:30px;height:30px}.urow>.uic svg{width:20px;height:20px}
+ .urow>div:nth-child(2){grid-row:1/3;min-width:0}
+ .urow>.uval{grid-column:3;grid-row:1;font-size:11px;align-self:end}.urow>.uval span{padding:0 4px;border-width:1px}.urow>.uval small{display:none}
+ .urow>.ubuy,.urow>div:last-child:not(:nth-child(2)){grid-column:3;grid-row:2}
+ .urow>div:last-child:not(:nth-child(2)):not(.uval){grid-row:1/3}
+ .un{font-size:12.5px;line-height:1.15}.un .lvc{font-size:10px;padding:0 3px;margin-left:4px;border-width:1px}
+ .ud{font-size:10.5px;line-height:1.25}
+ .urow .odds{font-size:10px}
+ .segs{margin-top:2px;max-width:150px}.segs i{height:4px}
+ .ubuy{min-width:72px;min-height:28px;font-size:12px;border-width:2px;padding:0 6px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.2),0 2px 0 #000}
+ .urow .ctile{width:28px!important;height:28px!important;font-size:11px}
+ .minidie,.minidie .die{width:26px;height:26px;--s:26px}.minidie .die{padding:3px}
+ .fcs{gap:2px;margin-top:2px}.fc{width:17px;height:17px;font-size:10px;border-width:1px}
+ .subs{gap:5px;padding-bottom:3px}.subs button{min-height:28px;font-size:12px;border-width:2px;box-shadow:0 2px 0 #000}
+ /* bestiary */
+ .bgrid{grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:5px}
+ .bc{padding:5px;gap:1px}.bc b{font-size:12px}.bc .bm{font-size:10px}.bc .ud{font-size:10px}
+ .bc .fc{width:15px;height:15px;font-size:9px}.bc .ctile{width:28px!important;height:28px!important}
+ .blist{grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:5px}.blist div{font-size:11px;padding:4px}.blist canvas{width:72px;height:50px}
+ /* history */
+ .fq{grid-template-columns:52px minmax(0,1fr);gap:6px;margin-bottom:4px}.fq b{font-size:12px}.fq b small{font-size:10px}
+ .fqb{height:52px;gap:4px}.fqb span{font-size:11px}.fqb em{font-size:10px}.fqb i{border-width:1px}
+ .hrow{grid-template-columns:76px minmax(0,1fr) 54px;gap:6px;margin:2px 0;font-size:11px}.hrow .bar{height:10px}.hrow .sw{width:11px;height:11px}
+ .hlist{gap:3px}.hlist div{padding:2px 6px;font-size:11px}.hlist b{font-size:12px}
+ /* ascension + skill tree */
+ .asch{padding:4px 8px;margin-bottom:3px;gap:8px}.asch h3{font-size:13px}.asch p{font-size:10.5px}.asch .abar{height:7px;margin-top:3px}
+ .ascgo{font-size:13px;min-height:32px;padding:4px 10px;border-width:2px}
+ .skt{grid-template-columns:50px 16px repeat(4,minmax(0,1fr));gap:13px 6px;padding:11px 2px 0}
+ .skn{font-size:9.5px;gap:1px}.skn i{width:28px;height:28px;border-width:2px;border-radius:6px;box-shadow:0 2px 0 #000}.skn.root i{width:40px;height:40px}
+ .skn:not(.root)::before{left:-10px;top:14px;width:10px;height:3px}
+ .skt .vline{margin:16px 0;border-width:3px}.skt .vline::before{left:-22px;width:19px;height:3px}
+ .skbr{font-size:9px;top:-13px}
+ .skd{padding:4px 8px;margin-top:4px;font-size:11px;gap:8px}.skd b{font-size:13px}
+ /* title screen */
+ #title{padding:6px 10px}
+ .logo{font-size:clamp(28px,11vh,48px)}.logo small{font-size:12px;margin-top:3px}
+ .tdice{margin:6px 0 4px;--s:clamp(28px,8vh,40px)}
+ #title.sub .logo{font-size:20px}
+ .tmenu{gap:6px;margin-top:6px;max-width:420px}
+ .tmenu button{min-height:38px;font-size:15px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.25),0 3px 0 #000}.tmenu button small{font-size:11px}
+ .tmenu.opt{grid-template-columns:1fr 1fr;max-width:520px}.tmenu.opt .trow2{display:contents}
+ .eula{height:calc(100dvh - 150px);font-size:12.5px;padding:6px 10px}.eula h4{font-size:13px;margin:6px 0 2px}
+ .eh{font-size:16px}.eck{margin:5px auto 0;font-size:12px}.eck input{width:17px;height:17px}
+ .slots{gap:5px}
+ /* tower */
+ .tpanel{gap:8px;padding:6px 8px}.tpanel h3{font-size:17px}.tpanel p{font-size:12px;margin:1px 0 4px}
+ .tpanel.shop{grid-template-columns:minmax(0,.32fr) minmax(0,2fr)}
+ .say{font-size:11px;padding:2px 6px;margin-bottom:4px}
+ .sgrid{grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:4px}
+ .sit{padding:3px 4px;font-size:10px;gap:1px}.sit b{font-size:11px}.sit>div:not(.top){font-size:9.5px;line-height:1.2}
+ .sit .ic2{width:18px;height:18px}.sit .ubuy{min-height:24px;font-size:10.5px;margin-top:1px;padding:0 4px}
+ .drop{padding:4px 6px;gap:6px;margin-top:4px;font-size:11px}.drop .ic2{width:28px;height:28px}.drop b{font-size:13px}.drop .cmp{font-size:10.5px}.drop .ubuy{min-height:26px;min-width:70px}
+ /* main screen */
+ .right{gap:5px}
+ .bosscard{grid-template-columns:46px minmax(0,1fr);gap:6px;padding:4px;border-width:2px}
+ .bosscard canvas{width:46px;height:32px}.bosscard .t,.bosscard .s{font-size:11px}.bosscard .s{margin:1px 0}
+ .fightb{min-height:28px;font-size:13px;border-width:2px}
+ .gauge{width:clamp(70px,21vh,112px);padding:5px;border-width:3px}
+ .gauge small{font-size:10px}.gauge strong{font-size:15px}.gauge em{font-size:12px;padding:0 4px;margin-top:2px}
+ .dw{min-width:38px}.pop{font-size:11px;min-height:13px}
+ .he b{font-size:13px}.he i{font-size:11px}
+ /* history in two columns */
+ .hcols{columns:2;column-gap:14px}.hcols>*{break-inside:avoid}.hcols h3{break-after:avoid;margin-top:4px}
+ /* tower side panel */
+ .tside2{padding:4px 5px;gap:3px;font-size:11px}.tside2 h4{font-size:11.5px}.kp{grid-template-columns:34px 1fr}.kp .kn{width:34px;height:36px}
+ /* ascension: detail card beside the tree */
+ .p-asc{grid-template-columns:minmax(0,1fr) 160px}
+ .p-asc>.skt{grid-column:1}
+ .p-asc>.skd{grid-column:2;grid-row:3;align-self:stretch;margin-top:0;display:flex;flex-direction:column;justify-content:space-between;gap:6px}
+ .p-asc>.skd .ubuy{width:100%}
+ .p-asc>.ascdone{grid-column:1/-1}
+ .fqb{height:34px}.fq{margin-bottom:2px}
+ .urow{padding:4px 6px}.plist{gap:4px}.subs button{min-height:26px}
+ .bc .ud{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+}
+</style>
+<style id="safe">
+/* Fill the whole screen; keep buttons clear of a camera notch (Android app sets --sal/--sar). */
+:root{--sl:max(env(safe-area-inset-left,0px),var(--sal,0px));--sr:max(env(safe-area-inset-right,0px),var(--sar,0px))}
+html,body{background:#120a1e}
+.app,.tower{padding-left:calc(10px + var(--sl));padding-right:calc(10px + var(--sr))}
+#title{padding-left:calc(10px + var(--sl));padding-right:calc(10px + var(--sr))}
+.ov{padding-left:calc(5px + var(--sl));padding-right:calc(5px + var(--sr))}
 </style>
 <div id="title"><div class="tbox"><div class="logo">DICE BEASTS<small>a roguelike dice adventure</small></div><div class="tdice" id="tdice"></div><div id="tbody"></div></div></div>
 <div class="ov" id="ov" role="dialog" aria-modal="true"><div class="sheet" id="sheet"></div></div>
@@ -625,15 +735,15 @@ const FACEN=['Ones','Twos','Threes','Fours','Fives','Sixes'];
 const CUP={W:{b:60,d:'White faces earn +50% per level.'},R:{b:80,d:'Red faces earn +50% per level.'},G:{b:120,d:'Green faces earn +50% per level.'},B:{b:100,d:'Blue faces earn +50% and give +10% more EXP per level.'},Y:{b:400,d:'Gold faces earn +50% per level.'},P:{b:300,d:'Each purple face adds +0.5 more mult per level.'}};
 const cMult=c=>c==='P'?1:1+.5*((S.colL||{})[c]||0);
 const fBase=i=>40*(i+1),newDieCost=n=>Math.round(5000*100**(n-2)),paintCost=k=>Math.round(200*3**k),upDieCost=l=>Math.round(100*5**l);
-const FMUL=[1.2,1.25,1.3,1.35,1.4,1.5],PARM=1.15,parBase=600;
-const TF=()=>S.faceL.reduce((a,b)=>a+b,0)+(S.parL?S.parL.odd+S.parL.even:0),TC=()=>Object.values(S.colL).reduce((a,b)=>a+b,0);
+const FMUL=[1.2,1.25,1.3,1.35,1.4,1.5],PARM={odd:1.2,even:1.15},parBase=510;
+const TF=()=>S.faceL.reduce((a,b)=>a+b,0),TC=()=>Object.values(S.colL).reduce((a,b)=>a+b,0);
 const fresh=(reb=0,k={})=>({asc:k.asc||0,sk:k.sk||{},skp:k.skp||0,maxReb:Math.max(k.maxReb||0,reb),combos:k.combos||{},tower:{best:(k.tower&&k.tower.best)||0,rbest:0,run:null},codex:k.codex||{},pathsUsed:k.pathsUsed||{},stats:{faces:[],colors:{},dieEarn:[],best:[]},cos:k.cos||{bg:'nebula',skin:'violet',dice:'classic'},rebT:Math.round(baseThr(reb,k.rebM||1)*((k.sk||{}).swift?.7:1)),ver:4,mom:0,stash:{},firstLeg:true,rebM:k.rebM||1,boxes:[0,0,0,0],guard:mkGuard(reb),avg:8*2**reb,ftype:null,rebReady:false,gBest:0,dice:(k.sk||{}).headst?[mkDie(),mkDie(),mkDie()]:[mkDie(),mkDie()],show:[0,0,0],up:[0,0,0],buy:{paint:0},coins:(k.sk||{}).headst?50000:0,earned:0,lv:1,xp:0,picks:0,luck:0,offerN:3,owned:{},
   upg:{},faceL:[0,0,0,0,0,0],parL:{odd:0,even:0},colL:{W:0,R:0,G:0,B:0,Y:0,P:0},boss:mkTimed(0,!reb&&!k.rebM),spawnAt:Date.now()+(reb||k.rebM?15:2)*60000,bossM:1,beaten:0,path:k.path||'bal',reb,auto:!!k.auto,autoUnlocked:!!k.autoUnlocked,fast:!!k.fast,phase:reb?'path':'play',fight:null,win:null,
   amt:k.amt||1,beasts:k.beasts||[],hist:[],
   s:{white:1,cpay:1,nc:1,red:4,green:2,blue:.2,gold:5,purple:1,combo:1,bond:1,prism:0,high:1,one:1,xpm:1,coin:1,global:1,crit:0,time:.5,over:0,boss:1,bounty:1},
   st:{best:k.best||0,rolls:0},last:null});
 const need=l=>Math.round(30*1.3**(l-1)*((S&&S.xpS)||1));
-const uv=id=>{const u=UP[id],l=S.upg[id]||0;return u.v(u.cap?Math.min(l,capOf(u)):l)}, dMult=i=>1+.5*(S.up[i]||0), fMult=v=>FMUL[v-1]**(S.faceL[v-1]||0)*PARM**((S.parL||{})[v%2?'odd':'even']||0);
+const uv=id=>{const u=UP[id],l=S.upg[id]||0;return u.v(u.cap?Math.min(l,capOf(u)):l)}, dMult=i=>1+.5*(S.up[i]||0), fMult=v=>FMUL[v-1]**(S.faceL[v-1]||0)*PARM[v%2?'odd':'even']**((S.parL||{})[v%2?'odd':'even']||0);
 const sk=id=>!!(S&&S.sk&&S.sk[id]),ascBase=()=>1+(sk('ascp')?.5*(S.asc||0):0),rebGain=p=>Math.max(2,gainAt(p))*(sk('interest')?1.25:1)*(sk('master')?1.5:1);
 const rebMult=()=>S.rebM*ascBase(), baseMult=()=>1+.5*S.reb;
 const baseThr=(r,m)=>Math.round(2.5e6*(m||1)*3**r);
@@ -1087,10 +1197,10 @@ function panelBody(){
 function subBody(){const tab=sub;
   if(tab==='colors')return `<div class="ud" style="margin-bottom:2px">Make a color pay more on every die. Prices are shared: every color level bought makes ALL color upgrades 5× pricier. Pair it with painting faces (Dice category) and color special dice.</div>`+Object.keys(CUP).map(c=>{const l=S.colL[c]||0,p=plan(CUP[c].b,5,TC(),0),cnt=faces().filter(x=>x.f.c===c).length;
     return row({key:'c:'+c,icon:`<div class="minidie">${dieHTML({v:5,c},'')}</div>`,name:COL[c].n,lv:l,desc:CUP[c].d+` <span style="color:var(--mute)">(${cnt} face${cnt===1?'':'s'} on your dice)</span>`,cur:c==='P'?'+'+fx(.5*l):'×'+sm(1+.5*l),nxt:c==='P'?'+'+fx(.5*(l+p.n)):'×'+sm(1+.5*(l+p.n)),unit:c==='P'?'mult per face':'per face',cost:p.cost,n:p.n})}).join('');
-  if(tab==='faces')return `<div class="ud" style="margin-bottom:2px">Every die face showing this number pays extra, on all your dice. Prices are shared: every face level bought (including Odds and Evens) makes ALL face upgrades 5× pricier. Color upgrades are under Colors.</div>`+FACEN.map((nm,i)=>{const l=S.faceL[i],p=plan(fBase(i),5,TF(),0);
+  if(tab==='faces')return `<div class="ud" style="margin-bottom:2px">Every die face showing this number pays extra, on all your dice. Prices are shared: every face level bought makes ALL six face upgrades 5× pricier. Odds and Evens have their own prices. Color upgrades are under Colors.</div>`+FACEN.map((nm,i)=>{const l=S.faceL[i],p=plan(fBase(i),5,TF(),0);
     return row({key:'f:'+i,icon:`<div class="minidie">${dieHTML({v:i+1,c:'W'},'')}</div>`,name:nm,lv:l,desc:`${nm} earn ×${FMUL[i]} per level (stacks). Higher faces get bigger boosts.`,cur:'×'+sm(FMUL[i]**l),nxt:'×'+sm(FMUL[i]**(l+p.n)),unit:'per face',cost:p.cost,n:p.n})}).join('')
-    +`<h3>Odd or Even</h3>`+[['odd','Odds','1, 3 and 5',[1,3,5]],['even','Evens','2, 4 and 6',[2,4,6]]].map(([k,nm,d,vs])=>{const l=S.parL[k],p=plan(parBase,5,TF(),0);
-      return row({key:'p:'+k,icon:`<div class="minidie">${dieHTML({v:vs[1],c:'W'},'')}</div>`,name:nm,lv:l,desc:`Faces showing ${d} earn ×${PARM} per level (stacks with each face's own upgrade).`,cur:'×'+sm(PARM**l),nxt:'×'+sm(PARM**(l+p.n)),unit:'per face',cost:p.cost,n:p.n})}).join('');
+    +`<h3>Odd or Even</h3>`+[['odd','Odds','1, 3 and 5',[1,3,5]],['even','Evens','2, 4 and 6',[2,4,6]]].map(([k,nm,d,vs])=>{const l=S.parL[k],p=plan(parBase,5,l,0);
+      return row({key:'p:'+k,icon:`<div class="minidie">${dieHTML({v:vs[1],c:'W'},'')}</div>`,name:nm,lv:l,desc:`${d} earn ×${PARM[k]} per level. Own price: face upgrades don't raise it.`,cur:'×'+sm(PARM[k]**l),nxt:'×'+sm(PARM[k]**(l+p.n)),unit:'per face',cost:p.cost,n:p.n})}).join('');
   if(tab==='dice'){const dieCost=newDieCost(S.dice.length),pCost=paintCost(S.buy.paint),hasW=faces().some(x=>x.f.c==='W');
     return row({key:'d:new',icon:IC.dice,name:'New die',lv:S.dice.length,max:8,desc:'More dice, more color sets and combos. Each new die costs 100× the last.',cur:S.dice.length+' dice',nxt:(S.dice.length+1)+' dice',unit:'dice',maxed:S.dice.length>=8,cost:dieCost,n:1})
      +row({key:'d:paint',icon:IC.faces,name:'Paint a face',lv:S.buy.paint,desc:hasW?'A random white face turns red, green, blue or purple.':'No white faces left to paint.',cur:'White',nxt:'Color',unit:'one face',maxed:!hasW,cost:pCost,n:1})
@@ -1121,13 +1231,13 @@ function panelBody2(){
     const cols=Object.keys(COL).map(c=>`<div class="hrow"><span><i class="sw" style="--face:${COL[c].f}"></i>${COL[c].n}</span><div class="bar"><b style="width:${(st.colors[c]||0)/mxC*100}%;background:${COL[c].f}"></b></div><span>${Math.round((st.colors[c]||0)/tc*100)}%</span></div>`).join('');
     const earn=de.map((v,i)=>`<div class="hrow"><span>Die ${i+1}</span><div class="bar"><b style="width:${v/mxE*100}%;background:linear-gradient(90deg,#ffc83d,#f39c12)"></b></div><span>${short(v)}</span></div>`).join('');
     const best=st.best.map((b,k)=>`<div><span>#${k+1} <span class="fcs" style="display:inline-flex;vertical-align:middle">${b.f.map(([v,c])=>`<span class="fc" style="--face:${COL[c].f};--pip:${COL[c].p}">${v}</span>`).join('')}</span> ${b.t.join(' · ')}</span><b>+${short(b.v)}</b></div>`).join('')||'<div>No rolls yet.</div>';
-    return `<div class="ud">Stats for this run.</div><h3>How often each face lands</h3>${fq}<h3>Colors rolled</h3>${cols}<h3>Top earning dice</h3>${earn}<h3>Best rolls</h3><div class="hlist">${best}</div><h3>Recent rolls</h3><div class="hlist">${S.hist.slice(0,15).map(h=>`<div><span>${h.t.join(' · ')||'No bonus'}</span><b>${h.d!=null?'Hit '+short(h.d)+' · ':''}+${short(h.v)}</b></div>`).join('')||'<div>No rolls yet.</div>'}</div>`}
+    return `<div class="ud">Stats for this run.</div><div class="hcols"><h3>How often each face lands</h3>${fq}<h3>Colors rolled</h3>${cols}<h3>Top earning dice</h3>${earn}<h3>Best rolls</h3><div class="hlist">${best}</div><h3>Recent rolls</h3><div class="hlist">${S.hist.slice(0,15).map(h=>`<div><span>${h.t.join(' · ')||'No bonus'}</span><b>${h.d!=null?'Hit '+short(h.d)+' · ':''}+${short(h.v)}</b></div>`).join('')||'<div>No rolls yet.</div>'}</div></div>`}
   return ''}
 const TABS=[['upg','Upgrades','up'],['dice','Dice lab','dice'],['boxes','Boxes','box'],['special','Special dice','cards'],['beasts','Bestiary','beasts'],['hist','History & stats','hist'],['asc','Ascension','eye']];
 function showPanel(t,keep){if(t==='faces'||t==='colors'){sub=t;t='dice'}if(t)tab=t;if(!keep)setTimeout(()=>tutEv('panel:'+tab),50);
   const amtOn=tab==='upg'||(tab==='dice'&&sub!=='dice');
   open(`<div class="phead"><h2>${tab==='dice'?{dice:'Dice',faces:'Faces',colors:'Colors'}[sub]:TABS.find(x=>x[0]===tab)[1]}</h2><span class="cchip"><span class="cn"></span>${short(S.coins)}</span>${amtOn?`<div class="amts">${[1,5,10,25,'max'].map(a=>`<button data-a="${a}" class="${S.amt==a?'on':''}">${a==='max'?'MAX':a+'×'}</button>`).join('')}</div>`:'<span style="margin-left:auto"></span>'}<button class="xbtn" id="px" aria-label="Close">X</button></div>
-   <div class="tabs">${TABS.map(([id,n,ic])=>`<button class="tab${tab===id?' on':''}" data-t="${id}">${IC[ic]}${n}</button>`).join('')}</div><div class="plist">${panelBody()}</div>`,keep,'panel');
+   <div class="tabs">${TABS.map(([id,n,ic])=>`<button class="tab${tab===id?' on':''}" data-t="${id}">${IC[ic]}${n}</button>`).join('')}</div><div class="plist p-${tab}">${panelBody()}</div>`,keep,'panel');
   const sh=$('#sheet');
   sh.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{tab=b.dataset.t;showPanel(null,true);sh.querySelector('.plist').scrollTop=0});
   sh.querySelectorAll('[data-sub]').forEach(b=>b.onclick=()=>{sub=b.dataset.sub;showPanel(null,true);sh.querySelector('.plist').scrollTop=0});
@@ -1147,7 +1257,7 @@ function showPanel(t,keep){if(t==='faces'||t==='colors'){sub=t;t='dice'}if(t)tab
 function buy(key){ecache.t=0;const [k,id]=key.split(':');let msg='';
   if(k==='u'){const u=UP[id],l=S.upg[id]||0,p=plan(u.base,u.g,l,u.cap?capOf(u):0);if(p.maxed||S.coins<p.cost)return;S.coins-=p.cost;S.upg[id]=l+p.n;msg=`${u.n} LV ${l+p.n}`}
   if(k==='c'){const l=S.colL[id]||0,p=plan(CUP[id].b,5,TC(),0);if(S.coins<p.cost)return;S.coins-=p.cost;S.colL[id]=l+p.n;msg=`${COL[id].n} LV ${S.colL[id]}`}
-  if(k==='p'){const l=S.parL[id],p=plan(parBase,5,TF(),0);if(S.coins<p.cost)return;S.coins-=p.cost;S.parL[id]=l+p.n;msg=`${id==='odd'?'Odds':'Evens'} LV ${S.parL[id]}`}
+  if(k==='p'){const l=S.parL[id],p=plan(parBase,5,l,0);if(S.coins<p.cost)return;S.coins-=p.cost;S.parL[id]=l+p.n;msg=`${id==='odd'?'Odds':'Evens'} LV ${S.parL[id]}`}
   if(k==='f'){const i=+id,l=S.faceL[i],p=plan(fBase(i),5,TF(),0);if(S.coins<p.cost)return;S.coins-=p.cost;S.faceL[i]+=p.n;msg=`${FACEN[i]} LV ${S.faceL[i]}`}
   if(k==='d'){if(id==='new'){const c=newDieCost(S.dice.length);if(S.dice.length>=8||S.coins<c)return;S.coins-=c;msg=addDie()}
     else if(id==='paint'){const c=paintCost(S.buy.paint),x=pickF(f=>f.c==='W');if(!x||S.coins<c)return;S.coins-=c;S.buy.paint++;x.f.c=rnd(['R','G','B','P']);msg=`Die ${x.i+1}: its ${x.f.v} face is now ${COL[x.f.c].n}.`}
@@ -1206,12 +1316,46 @@ function titleScreen(skipLoad){musPlay('title');const T=$('#title');T.hidden=fal
   const tips=['Tip: 2+ dice of one color add mult.','Tip: bosses arrive on a timer, so prepare.','Tip: your first box every run is Legendary.','Tip: overshoot the rebirth gauge for bigger multipliers.','Tip: store special dice to switch builds mid-run.'];
   $('#tbody').innerHTML=`<div class="lbar"><b id="lb"></b></div><div class="ltip" id="ltip">Loading…</div>`;let p=0,done=false;const t0=performance.now();
   try{document.fonts.ready.then(()=>done=true)}catch(e){done=true}
-  const iv=setInterval(()=>{p=Math.min(done&&performance.now()-t0>1400?100:92,p+7+Math.random()*9);$('#lb').style.width=p+'%';$('#ltip').textContent=tips[Math.floor(p/21)%tips.length];if(p>=100){clearInterval(iv);setTimeout(firstEnter,250)}},120)}
+  const iv=setInterval(()=>{p=Math.min(done&&performance.now()-t0>1400?100:92,p+7+Math.random()*9);$('#lb').style.width=p+'%';$('#ltip').textContent=tips[Math.floor(p/21)%tips.length];if(p>=100){clearInterval(iv);setTimeout(()=>eulaOk()?firstEnter():showEula(),250)}},120)}
 function titleMenu(){musPlay('title');$('#title').classList.remove('sub');const cur=rawSlot(slot),any=[1,2,3].some(n=>rawSlot(n));
   $('#tbody').innerHTML=`<div class="tmenu"><button id="tCont" style="background:#4cc65a" ${cur?'':'disabled'}>CONTINUE SET<small>${cur?`Set ${slot} · `+slotSum(cur):'No set yet'}</small></button>
    <button id="tNew" style="background:#ff6fa8">NEW SET</button><button id="tSave" style="background:#4aa8ff" ${any?'':'disabled'}>SAVE FILES</button><div class="trow2"><button id="tPro" style="background:#8a3a5e">PROLOGUE</button><button id="tOpt" style="background:#7a7a96">OPTIONS</button></div></div>`;
   $('#tCont').onclick=()=>{tone(660,.08);const j=load(slot);if(j)start(j,true)};
   $('#tNew').onclick=()=>pickSlot();$('#tSave').onclick=()=>saveFiles();$('#tOpt').onclick=()=>options();$('#tPro').onclick=()=>playPrologue(()=>titleMenu())}
+const GAME_V='1.3.1',EULA_V=1;
+const EULA=[['Agreement','This End User License Agreement is between you and the Dice Beasts Development Team for the game Dice Beasts. By tapping ACCEPT and playing the game, you agree to these terms. If you do not agree, do not play the game and delete your copy.'],
+['1. License','You get a personal, free, non-exclusive and non-transferable license to install and play Dice Beasts on your own devices for personal, non-commercial fun.'],
+['2. What you may not do','You may not sell, rent or charge for the game; copy or share modified versions; reverse engineer it except where the law allows; remove its notices; or use it to break any law.'],
+['3. Ownership','The game is licensed, not sold. Its code, pixel art, characters (including the Dice Gambit and The House), story, music and sounds belong to the Developer and are protected by the Intellectual Property Code of the Philippines (RA 8293).'],
+['4. Inspiration','The style was inspired by Draw A Card (Roblox) and Balatro. Dice Beasts uses no code, art or music from those games, and their owners do not endorse it.'],
+['5. Privacy','The game collects no personal data and needs no account. Your saves and settings stay on your device only. This follows the Data Privacy Act of 2012 (RA 10173).'],
+['6. Virtual items','Coins, dice, gear and other in-game items have no real-world value and cannot be sold or traded. There are no in-app purchases. Updates may rebalance or change them.'],
+['7. Health','Take breaks during long sessions. Stop playing if you feel eye strain, dizziness or discomfort. Some screens use flashing effects.'],
+['8. Updates','The Developer may release updates that fix, add or change things. This Agreement covers all updates unless an update comes with a new one, which you will be asked to accept.'],
+['9. No warranty','The game is provided "as is". It may have bugs and may not work on every device.'],
+['10. Limit of liability','The Developer is not responsible for lost saves, data or progress, or for any indirect damage from using the game. Export your save to keep a backup.'],
+['11. Ending this Agreement','Your license ends if you break these terms. You can end it at any time by uninstalling the game.'],
+['12. Governing law','This Agreement follows the laws of the Republic of the Philippines.']];
+const CHANGES=[
+['1.3.1','Fullscreen fix','The back, home and recent-apps buttons stay hidden until you swipe from the edge.','The game fills the whole screen, and buttons stay clear of the camera notch.','Version numbers now use the MAJOR.MINOR.PATCH format.'],
+['1.3.0','Odds and Evens rebalance','Odds and Evens upgrades are 15% cheaper.','Face upgrades no longer raise their prices, and they no longer raise face prices.','Odds now give ×1.2 per level (Evens stay ×1.15).'],
+['1.2.0','Phone layout','Menus are more compact, so most screens fit without scrolling.','The phone\'s font-size setting no longer enlarges the game.','Updates now show right away after installing.'],
+['1.1.0','License agreement','The End User License Agreement appears the first time you play.','Options shows the License Agreement and the game version.','New builds install over the old app and keep your saves.'],
+['1.0.0','First release','Main game, bosses, Rebirth, Ascension and Skill Tree, Bestiary, the Tower, prologue, tutorial and soundtrack.']];
+function showChanges(){$('#title').classList.add('sub');
+  $('#tbody').innerHTML=`<div class="eh">WHAT'S NEW</div><div class="eula">${CHANGES.map(([v,t,...l])=>`<h4>v${v} · ${t}${v===GAME_V?' <span style="color:#7dff8a">(this version)</span>':''}</h4>${l.map(x=>`<p>• ${x}</p>`).join('')}`).join('')}</div><div class="tmenu">${titleBack()}</div>`;
+  $('#tBack').onclick=options}
+function eulaOk(){try{return +localStorage.getItem('db-eula')>=EULA_V}catch(e){return true}}
+function showEula(view,declined){$('#title').classList.add('sub');
+  $('#tbody').innerHTML=`<div class="eh">END USER LICENSE AGREEMENT</div>${declined?`<p class="sub" style="color:#ff8a8a;margin:4px 0">You need to accept the agreement to play Dice Beasts.</p>`:''}<div class="eula" id="eBox">${EULA.map(([h,p])=>`<h4>${h}</h4><p>${p}</p>`).join('')}<p style="color:#a99ccf;margin-top:10px">Dice Beasts v${GAME_V} · Agreement version ${EULA_V}</p></div>`+
+   (view?`<div class="tmenu">${titleBack()}</div>`:`<label class="eck off" id="eLab"><input type="checkbox" id="eChk" disabled><span id="eTxt">Scroll to the end to continue</span></label><div class="tmenu" style="margin-top:4px"><div class="trow2"><button id="eNo" style="background:#a83a4a">DECLINE</button><button id="eYes" style="background:#4cc65a" disabled>ACCEPT</button></div></div>`);
+  if(view){$('#tBack').onclick=options;return}
+  const box=$('#eBox'),chk=$('#eChk'),yes=$('#eYes');
+  const atEnd=()=>{if(box.scrollTop+box.clientHeight>=box.scrollHeight-12&&chk.disabled){chk.disabled=false;$('#eLab').classList.remove('off');$('#eTxt').textContent='I have read and agree to the End User License Agreement'}};
+  box.onscroll=atEnd;setTimeout(atEnd,50);
+  chk.onchange=()=>{yes.disabled=!chk.checked;try{tone(chk.checked?880:440,.06,'square',.04)}catch(e){}};
+  yes.onclick=()=>{try{localStorage.setItem('db-eula',EULA_V)}catch(e){}firstEnter()};
+  $('#eNo').onclick=()=>showEula(false,true)}
 function titleBack(){return `<button class="btn alt" id="tBack">Back</button>`}
 function pickSlot(){$('#title').classList.add('sub');$('#tbody').innerHTML=`<p class="sub" style="color:#cfc4f0">Choose a slot for your new set.</p><div class="slots">${[1,2,3].map(n=>{const j=rawSlot(n);return `<div class="slot"><div><b>Set ${n}</b><div class="odds">${slotSum(j)}</div></div><div class="bt"><button data-n="${n}" ${j?'class="dl"':''}>${j?'OVERWRITE':'START'}</button></div></div>`}).join('')}</div>${titleBack()}`;
   $('#tbody').querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{const n=+b.dataset.n;if(rawSlot(n)&&!b.dataset.c){b.dataset.c=1;b.textContent='SURE?';return}
@@ -1225,8 +1369,8 @@ function saveFiles(msg){$('#title').classList.add('sub');$('#tbody').innerHTML=`
   tb.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{const n=b.dataset.i;$('#tbody').innerHTML=`<p class="sub" style="color:#cfc4f0">Paste a save code into Set ${n}${rawSlot(n)?' (this replaces it)':''}.</p><textarea class="code" id="imp"></textarea><button class="btn" id="go2">Import</button>${titleBack()}`;
     $('#go2').onclick=()=>{try{const txt=decodeURIComponent(escape(atob($('#imp').value.trim())));const j=JSON.parse(txt);if(!j||!j.dice)throw 0;localStorage.setItem('db-slot-'+n,txt);saveFiles(`Imported into Set ${n}.`)}catch(e){$('#go2').textContent='That code is not valid'}};$('#tBack').onclick=()=>saveFiles()});
   $('#tBack').onclick=titleMenu}
-function options(){$('#title').classList.add('sub');$('#tbody').innerHTML=`<div class="tmenu"><div class="trow2"><button id="oSnd" style="background:#5b4a8f">SOUND: ${snd?'ON':'OFF'}</button><button id="oMus" style="background:#5b4a8f">MUSIC: ${musOn?'ON':'OFF'}</button></div><button id="oVib" style="background:#5b4a8f">VIBRATION: ${vib?'ON':'OFF'}</button><button id="oPop" style="background:#5b4a8f">COMBO POP-UPS: ${popOn?'ON':'OFF'}</button><button id="oTut" style="background:#5b4a8f">${tut.replay?'TUTORIAL: PLAYS NEXT GAME ✓':'REPLAY TUTORIAL'}</button></div><p class="sub" style="color:#a99ccf;font-size:13px">Speed, looks and auto roll are set per save, from Settings inside the game.</p>${titleBack()}`;
-  $('#oSnd').onclick=()=>{snd=!snd;saveOpts();options()};$('#oMus').onclick=()=>{setMusic(!musOn);options()};$('#oVib').onclick=()=>{vib=!vib;saveOpts();options()};$('#oPop').onclick=()=>{popOn=!popOn;saveOpts();options()};$('#oTut').onclick=()=>{tut.replay=tut.replay?0:1;saveTut();options()};$('#tBack').onclick=titleMenu}
+function options(){$('#title').classList.add('sub');$('#tbody').innerHTML=`<div class="tmenu opt"><div class="trow2"><button id="oSnd" style="background:#5b4a8f">SOUND: ${snd?'ON':'OFF'}</button><button id="oMus" style="background:#5b4a8f">MUSIC: ${musOn?'ON':'OFF'}</button></div><button id="oVib" style="background:#5b4a8f">VIBRATION: ${vib?'ON':'OFF'}</button><button id="oPop" style="background:#5b4a8f">COMBO POP-UPS: ${popOn?'ON':'OFF'}</button><button id="oTut" style="background:#5b4a8f">${tut.replay?'TUTORIAL: PLAYS NEXT GAME ✓':'REPLAY TUTORIAL'}</button><button id="oEula" style="background:#5b4a8f">LICENSE AGREEMENT</button><button id="oNew" style="background:#5b4a8f">WHAT'S NEW</button></div><p class="sub" style="color:#a99ccf;font-size:13px">Speed, looks and auto roll are set per save, from Settings inside the game. · Version ${GAME_V}</p>${titleBack()}`;
+  $('#oSnd').onclick=()=>{snd=!snd;saveOpts();options()};$('#oMus').onclick=()=>{setMusic(!musOn);options()};$('#oVib').onclick=()=>{vib=!vib;saveOpts();options()};$('#oPop').onclick=()=>{popOn=!popOn;saveOpts();options()};$('#oTut').onclick=()=>{tut.replay=tut.replay?0:1;saveTut();options()};$('#oEula').onclick=()=>showEula(true);$('#oNew').onclick=showChanges;$('#tBack').onclick=titleMenu}
 function showSettings(){
   open(`<h2>Settings</h2><div class="two" style="margin-top:12px"><button class="btn alt" id="sSpd">Speed: ${S.fast?'2×':'1×'}</button><button class="btn alt" id="sSnd">Sound: ${snd?'on':'off'}</button><button class="btn alt" id="sMus">Music: ${musOn?'on':'off'}</button><button class="btn pur" id="sCos">Customize looks</button><button class="btn alt" id="sPop">Combo pop-ups: ${popOn?'on':'off'}</button><button class="btn alt" id="sTut">Replay tutorial</button><button class="btn alt" id="sRules">How to play</button><button class="btn alt" id="sMenu">Save &amp; main menu</button></div><button class="btn red" id="sRst">Reset this set</button><button class="btn" id="x">Done</button>`);
   $('#sCos').onclick=showCustomize;$('#sMenu').onclick=backToMenu;$('#sRules').onclick=showRules;$('#sTut').onclick=()=>{close();setTimeout(startTut,200)};$('#sPop').onclick=()=>{popOn=!popOn;saveOpts();showSettings()};
@@ -1751,7 +1895,7 @@ $('#portBtn').onclick=()=>document.body.classList.add('port');
 document.addEventListener('keydown',e=>{if(!S||paused)return;if(towerOn()){if((e.key===' '||e.key==='Enter')&&e.target.tagName!=='BUTTON'){e.preventDefault();tKey()}if(e.key==='Escape')closeTower();return}if((e.key==='q'||e.key==='Q')&&!modalOn())return useAbility();if((e.key===' '||e.key==='Enter')&&e.target.tagName!=='BUTTON'&&!modalOn()){e.preventDefault();roll()}});
 setInterval(()=>{if(S&&!paused&&S.phase==='play'){const up=bossUp();if(up&&!S.upSeen){S.upSeen=true;toast(`A ${tierName(S.boss)} boss appeared: ${S.boss.name}!`);tone(196,.25,'sawtooth',.06);tone(262,.3,'sawtooth',.05,.2);buzz([40,40,40]);save()}if(!up)S.upSeen=false;updArena();if(!modalOn()||1){const nt=$('#nextTxt');if(nt&&!S.rebReady&&rebPct()<100&&!S.boxes.some(n=>n>0))nt.textContent=up?`A ${tierName(S.boss)} boss is here: ${S.boss.name}. Tap FIGHT.`:`Next boss (${tierName(S.boss)}) in ${mmss(S.spawnAt-Date.now())}. Rebirth gauge ${pctTxt(rebPct())}.`}}const now=performance.now();inc=inc.filter(x=>now-x[0]<5000);const sum=inc.reduce((a,x)=>a+x[1],0);$('#rate').textContent='+'+short(sum/5)+'/s'},500);
 
-if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 titleScreen();
+if('serviceWorker' in navigator){if(window.Capacitor||location.hostname==='localhost'){navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{});if(window.caches)caches.keys().then(ks=>ks.forEach(k=>caches.delete(k))).catch(()=>{})}else if(location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{})}
 }</script>
 </body></html>
